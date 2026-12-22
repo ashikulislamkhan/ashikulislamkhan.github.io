@@ -1,38 +1,602 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="refresh" content="0; url=https://ashikulislamkhan.github.io/portfolio/">
-  <link rel="canonical" href="https://ashikulislamkhan.github.io/portfolio/">
-  <title>Portfolio of Ashikul Islam Khan</title>
-  
-  <script>
-    window.location.replace("https://ashikulislamkhan.github.io/portfolio/");
-  </script>
+  <title>Ashikul Islam Khan | Portfolio &amp; Curriculum Vitae</title>
+  <meta name="description" content="Portfolio of Md. Ashikul Islam (Ashikul Islam Khan) — Final-Year Economics Undergraduate | Development Economics & Policy Research | Business & Data Analytics | Content & Media | Climate Activist.">
+  <meta name="keywords" content="Ashikul Islam Khan, Md. Ashikul Islam, University of Dhaka Economics, Development Economics, Policy Research, Business Analyst, Data Analyst, SQL, Python, Power BI, Advanced Excel, Econometrics, Business Operations, Stakeholder Management, Energy Justice, Climate Activist, EF SET C2">
+  <link rel="canonical" href="https://ashikulislamkhan.github.io/">
 
-  <!-- SEO & Entity Data for Google -->
+  <!-- Open Graph / Social SEO -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ashikul Islam Khan | Portfolio &amp; Curriculum Vitae">
+  <meta property="og:description" content="Final-Year Economics Undergraduate | Development Economics & Policy Research | Business & Data Analytics | Content & Media | Climate Activist. Available Full-Time from Jan 2027.">
+  <meta property="og:url" content="https://ashikulislamkhan.github.io/">
+
+  <!-- Structured Data (JSON-LD) for Search Engine & Recruiter Indexing -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Person",
-    "name": "Ashikul Islam Khan",
-    "jobTitle": "Economic Researcher",
+    "name": "Md. Ashikul Islam",
+    "alternateName": "Ashikul Islam Khan",
+    "url": "https://ashikulislamkhan.github.io/",
+    "email": "mailto:inboxashikulislam@gmail.com",
+    "telephone": "+8801753932582",
+    "jobTitle": "Final-Year Economics Undergraduate | Development Economics & Policy Research | Business & Data Analytics | Content & Media | Climate Activist",
     "affiliation": {
       "@type": "CollegeOrUniversity",
-      "name": "University of Dhaka"
+      "name": "University of Dhaka",
+      "url": "https://www.du.ac.bd/"
     },
-    "url": "https://ashikulislamkhan.github.io/portfolio/",
     "sameAs": [
-      "https://www.linkedin.com/in/ashikplays19",
-      "https://orcid.org/0009-0001-2470-6484",
+      "https://www.linkedin.com/in/ashikul-islam-khan/",
+      "https://github.com/ashikulislamkhan",
       "https://www.researchgate.net/profile/Ashikul-Islam-Khan",
-      "https://x.com/AshikPlays19"
+      "https://scholar.google.com/citations?hl=en&authuser=3&user=39HR9nwAAAAJ",
+      "https://orcid.org/0009-0001-2470-6484"
     ]
   }
   </script>
+  
+  <!-- Tomasz Gajda Signature Fonts: Montserrat & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles.css?v=20261223">
+  <noscript><style>.drive-sync-img{display:none!important;}.hero-cover-wrap.is-loading::after,.hero-avatar-frame.is-loading::before{display:none!important;}</style></noscript>
+
+  <!-- Start live Google Drive folder scan immediately in parallel with page render -->
+  <script src="portfolio-data.js?v=20261223"></script>
+  <script src="drive-sync.js?v=20261223"></script>
 </head>
-<body style="background:#0f172a; color:#fff; font-family:sans-serif; text-align:center; padding-top:20vh;">
-  <p>Redirecting to <a href="https://ashikulislamkhan.github.io/portfolio/" style="color:#38bdf8;">portfolio</a>...</p>
+<body>
+
+  <!-- =========================================================================
+       Navigation Header (Tomasz Gajda Minimalist Layout)
+       ========================================================================= -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="#hero" class="nav-brand">
+        <div class="brand-monogram">AK</div>
+        <div class="brand-text">
+          <span class="brand-title" id="navBrandName">Ashikul Islam Khan</span>
+          <span class="brand-subtitle">University of Dhaka · Economics</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Menu -->
+      <nav class="nav-menu" id="navMenu">
+        <a href="#about" class="nav-link">About me</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#portfolio" class="nav-link">Portfolio</a>
+        <a href="cv.html" class="nav-link nav-link-badge">Curriculum Vitae</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- Nav Actions: Theme Switcher on Top Right -->
+      <div class="nav-actions">
+        <button class="theme-switch-btn" id="themeToggleBtn" onclick="toggleThemeMode()" title="Switch Light / Dark Theme" aria-label="Toggle Theme">
+          <svg id="themeIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+
+        <!-- Mobile Nav Hamburger -->
+        <button class="mobile-nav-toggle" id="mobileNavToggle" onclick="toggleMobileNav()" aria-label="Open Navigation Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================================
+       Hero Section with Depth Effect Photo & Cover Showcase
+       ========================================================================= -->
+  <main>
+    <section class="section hero-section" id="hero">
+      <div class="container">
+        
+        <!-- Depth Effect Header: Wide Cover Banner with Overlapping Profile Avatar -->
+        <div class="hero-depth-container">
+          <div class="hero-cover-wrap is-loading">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Ashikul Islam Khan Cover Banner" class="hero-cover-img drive-sync-img" data-drive-role="cover" referrerpolicy="no-referrer" decoding="async" fetchpriority="high" />
+            <noscript><img src="images/cover.jpg" alt="Ashikul Islam Khan Cover Banner" class="hero-cover-img" /></noscript>
+            <div class="hero-cover-overlay"></div>
+          </div>
+          
+          <div class="hero-avatar-depth-wrap">
+            <div class="hero-avatar-frame is-loading">
+              <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Ashikul Islam Khan" class="hero-avatar-img drive-sync-img" data-drive-role="dp" referrerpolicy="no-referrer" decoding="async" fetchpriority="high" />
+              <noscript><img src="images/profile.jpg" alt="Ashikul Islam Khan" class="hero-avatar-img" /></noscript>
+              <span class="avatar-status-dot" title="Available for Roles"></span>
+            </div>
+            <div class="hero-avatar-meta">
+              <h2 class="hero-avatar-name">Ashikul Islam Khan</h2>
+              <div class="hero-avatar-dept">Department of Economics · University of Dhaka</div>
+              <div class="hero-avatar-pills">
+                <span class="hero-meta-pill">Development Economics</span>
+                <span class="hero-meta-pill">Policy Research</span>
+                <span class="hero-meta-pill">Data Analytics</span>
+                <span class="hero-meta-pill">Visual Media</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Main Hero Details Grid -->
+        <div class="hero-grid">
+          <!-- Left Hero Content -->
+          <div class="hero-content">
+            <span class="hero-greeting">Hi, I am</span>
+            <h1 class="hero-name" id="heroFullName">Ashikul Islam Khan</h1>
+            
+            <div class="hero-tagline" id="heroTagline">
+              Final-Year Economics Undergraduate | Development Economics & Policy Research | Business & Data Analytics | Content & Media | Climate Activist
+            </div>
+
+            <p class="hero-bio" id="heroBio">
+              Proactive, results-driven Final-Year Economics undergraduate at the University of Dhaka (available full-time from Jan 2027) combining quantitative data analysis (Advanced Excel, SQL, Python, Power BI), empirical policy research, and cross-functional operations leadership. Proven track record directing flagship events for 500+ participants, managing operations for a 200+ member organization, securing 5+ corporate brand sponsorships, publishing energy justice policy research, and producing 80+ high-impact branding and media assets.
+            </p>
+
+            <!-- Quick Social Links Bar -->
+            <div class="hero-socials">
+              <a href="https://github.com/ashikulislamkhan" target="_blank" rel="noopener" class="social-icon-btn" title="GitHub Profile">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+              </a>
+              <a href="https://linkedin.com/in/ashikul-islam-khan" target="_blank" rel="noopener" class="social-icon-btn" title="LinkedIn Profile">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              </a>
+              <a href="https://www.researchgate.net/profile/Ashikul-Islam-Khan" target="_blank" rel="noopener" class="social-icon-btn" title="ResearchGate Publications">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+              </a>
+              <a href="https://scholar.google.com/citations?hl=en&authuser=3&user=39HR9nwAAAAJ" target="_blank" rel="noopener" class="social-icon-btn" title="Google Scholar">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+              </a>
+              <a href="mailto:inboxashikulislam@gmail.com" class="social-icon-btn" title="Send Email">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              </a>
+            </div>
+
+            <!-- Hero Action Buttons -->
+            <div class="hero-buttons">
+              <a href="#contact" class="tg-btn tg-btn-primary">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+                <span>Contact me</span>
+              </a>
+              <a href="cv.html" class="tg-btn tg-btn-outline" title="Open Curriculum Vitae Subpage">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                <span>Curriculum Vitae</span>
+              </a>
+              <a href="https://drive.google.com/drive/folders/1A0wxWFheME4iqwdDmXPXaLomrhGNUptt?usp=drive_link" target="_blank" rel="noopener" class="tg-btn tg-btn-outline" title="Download Official PDF Resume">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                <span>PDF (Drive)</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Hero Visual / Profile Statistics Card -->
+          <div class="hero-visual">
+            <div class="profile-card">
+              <div class="profile-badge-row">
+                <div class="status-pill">
+                  <span class="pulse-indicator"></span>
+                  <span>Full-Time · Jan 2027</span>
+                </div>
+                <span style="font-size: 0.78rem; font-weight: 700; color: var(--text-muted); text-transform: uppercase;">Dhaka, BD</span>
+              </div>
+
+              <div class="affiliation-box">
+                <div class="du-seal-icon">DU</div>
+                <div class="affiliation-details">
+                  <h4>University of Dhaka</h4>
+                  <p>Department of Economics · Final Year</p>
+                </div>
+              </div>
+
+              <div class="profile-stats-grid" id="heroStatsGrid">
+                <a href="https://www.du.ac.bd/" target="_blank" rel="noopener" class="stat-item stat-item-link" title="Visit University of Dhaka Website">
+                  <span class="stat-number">University of Dhaka</span>
+                  <span class="stat-label">University &#8599;</span>
+                </a>
+                <a href="https://www.linkedin.com/in/ashikul-islam-khan/" target="_blank" rel="noopener" class="stat-item stat-item-link" title="View LinkedIn Profile">
+                  <span class="stat-number">BSS Economics (Final Year)</span>
+                  <span class="stat-label">Program &#8599;</span>
+                </a>
+                <a href="https://www.researchgate.net/profile/Ashikul-Islam-Khan" target="_blank" rel="noopener" class="stat-item stat-item-link" title="View ResearchGate Profile">
+                  <span class="stat-number">3 Papers</span>
+                  <span class="stat-label">Research Manuscripts &#8599;</span>
+                </a>
+                <a href="https://cert.efset.org/Z1zq7f" target="_blank" rel="noopener" class="stat-item stat-item-link" title="View Verified EF SET Certificate">
+                  <span class="stat-number">EF Set 75/100</span>
+                  <span class="stat-subnumber">C2 Proficient</span>
+                  <span class="stat-label">English Proficiency &#8599;</span>
+                </a>
+              </div>
+
+              <div class="profile-contact-quick">
+                <div class="quick-row">
+                  <span class="quick-label">Location</span>
+                  <span class="quick-val">Shahbag, Dhaka, Bangladesh</span>
+                </div>
+                <div class="quick-row">
+                  <span class="quick-label">Direct Email</span>
+                  <a href="mailto:inboxashikulislam@gmail.com" class="quick-val" style="color: var(--accent-electric);">inboxashikulislam@gmail.com</a>
+                </div>
+                <div class="quick-row">
+                  <span class="quick-label">Phone</span>
+                  <a href="tel:+8801753932582" class="quick-val">+880 1753-932582</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         About Me Section
+         ========================================================================= -->
+    <section class="section section-alt" id="about">
+      <div class="container">
+        <div class="tg-section-header">
+          <h2 class="tg-section-title">About Me</h2>
+          <div class="tg-divider">
+            <span class="tg-divider-line"></span>
+            <span class="tg-divider-diamond"></span>
+            <span class="tg-divider-line"></span>
+          </div>
+          <p class="tg-section-subtitle">Bridging empirical economics, quantitative data analytics, and impactful multimedia storytelling.</p>
+        </div>
+
+        <div class="about-card">
+          <p class="about-lead">
+            Proactive, detail-oriented Final-Year Economics undergraduate at the University of Dhaka (available full-time from Jan 2027) combining quantitative data analysis (Advanced Excel, SQL, Python, Power BI), empirical policy research, and cross-functional operations leadership. Experienced in directing flagship events for 500+ participants, leading a 200+ member organization, securing 5+ corporate sponsorships, authoring 15+ policy briefs, and delivering 80+ branding and media assets.
+          </p>
+
+          <div class="about-features-grid">
+            <div class="about-feat-box">
+              <div class="about-feat-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"></path><path d="m19 9-5 5-4-4-3 3"></path></svg>
+              </div>
+              <h4>Development Economics &amp; Policy</h4>
+              <p>Published energy justice policy research (CAB 2025), 15+ SDG policy briefs across 45+ sources (IISPPR), and 27-year macroeconomic pass-through analysis.</p>
+            </div>
+
+            <div class="about-feat-box">
+              <div class="about-feat-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+              </div>
+              <h4>Business &amp; Data Analytics</h4>
+              <p>Hands-on quantitative evaluation across 12+ datasets using Advanced Excel, SQL, Python, Power BI, and econometric modeling to inform strategic decisions.</p>
+            </div>
+
+            <div class="about-feat-box">
+              <div class="about-feat-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg>
+              </div>
+              <h4>Operations &amp; Media Production</h4>
+              <p>End-to-end administration for 200+ members, 5+ corporate sponsorships, 500+ attendee events, 80+ conference brand assets, and 7 promotional video campaigns.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         Skills Section (Core Competencies in Tomasz Gajda Grid)
+         ========================================================================= -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="tg-section-header">
+          <h2 class="tg-section-title">Skills</h2>
+          <div class="tg-divider">
+            <span class="tg-divider-line"></span>
+            <span class="tg-divider-diamond"></span>
+            <span class="tg-divider-line"></span>
+          </div>
+          <p class="tg-section-subtitle">Categorized competencies spanning analytical research, quantitative data tools, and creative production.</p>
+        </div>
+
+        <div class="skills-grid" id="competenciesContainer">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         Experience & Leadership Section
+         ========================================================================= -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <div class="tg-section-header">
+          <h2 class="tg-section-title">Experience</h2>
+          <div class="tg-divider">
+            <span class="tg-divider-line"></span>
+            <span class="tg-divider-diamond"></span>
+            <span class="tg-divider-line"></span>
+          </div>
+          <p class="tg-section-subtitle">Professional research appointments and student organizational leadership milestones.</p>
+        </div>
+
+        <div class="experience-layout">
+          <!-- 1. Professional Experience -->
+          <div class="exp-category-block">
+            <h3 class="exp-category-heading">Professional Experience</h3>
+            <div class="timeline-cards" id="workplacesContainer">
+              <!-- Rendered dynamically by app.js -->
+            </div>
+          </div>
+
+          <!-- 2. Leadership Experience -->
+          <div class="exp-category-block">
+            <h3 class="exp-category-heading">Leadership Experience</h3>
+            <div class="timeline-cards" id="leadershipContainer">
+              <!-- Rendered dynamically by app.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         Portfolio Section (Recent Work, Research Papers, Apps & Media)
+         ========================================================================= -->
+    <section class="section" id="portfolio">
+      <div class="container">
+        <div class="tg-section-header">
+          <h2 class="tg-section-title">Portfolio</h2>
+          <div class="tg-divider">
+            <span class="tg-divider-line"></span>
+            <span class="tg-divider-diamond"></span>
+            <span class="tg-divider-line"></span>
+          </div>
+          <p class="tg-section-subtitle">Published policy papers, econometric research, software projects, and multimedia productions.</p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="portfolio-filters">
+          <button class="filter-btn active" onclick="filterPortfolio('all')">All Works</button>
+          <button class="filter-btn" onclick="filterPortfolio('research')">Research Papers</button>
+          <button class="filter-btn" onclick="filterPortfolio('projects')">Software & Code</button>
+          <button class="filter-btn" onclick="filterPortfolio('media')">Creative & Media</button>
+        </div>
+
+        <!-- Dynamic Grid -->
+        <div class="portfolio-grid" id="portfolioGridContainer">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         Curriculum Vitae Showcase Section (Links to Dedicated Subpage cv.html)
+         ========================================================================= -->
+    <section class="section section-alt" id="curriculum-vitae">
+      <div class="container">
+        <div class="tg-section-header">
+          <h2 class="tg-section-title">Curriculum Vitae</h2>
+          <div class="tg-divider">
+            <span class="tg-divider-line"></span>
+            <span class="tg-divider-diamond"></span>
+            <span class="tg-divider-line"></span>
+          </div>
+          <p class="tg-section-subtitle">Academic profile, career appointments, and published research.</p>
+        </div>
+
+        <div class="cv-preview-card">
+          <p class="cv-preview-lead">
+            Explore my ATS-structured curriculum vitae detailing academic credentials at the University of Dhaka (available full-time from Jan 2027), quantified operations and sponsorship leadership, published policy research, technical web projects, verified certifications, and C2 English proficiency.
+          </p>
+
+          <div class="cv-preview-highlights">
+            <div class="cv-highlight-box">
+              <h4>Academic &amp; Availability</h4>
+              <p>BSS in Economics (Final Year — Available Full-Time from Jan 2027), University of Dhaka; HSC &amp; SSC GPA 5.00.</p>
+            </div>
+            <div class="cv-highlight-box">
+              <h4>Operations &amp; Impact</h4>
+              <p>VP @ ECC DU (200+ members, 500+ attendees, 5+ brand sponsors); Research Intern @ IISPPR (15+ briefs); Designer @ PPSRF (80+ assets).</p>
+            </div>
+            <div class="cv-highlight-box">
+              <h4>Analytics &amp; Research</h4>
+              <p>Advanced Excel, SQL, Python, Power BI, Econometrics; 1 published CAB conference paper &amp; 2 empirical working papers.</p>
+            </div>
+            <div class="cv-highlight-box">
+              <h4>Verified Credentials</h4>
+              <p>EF Set 75/100 (C2 Proficient), 5 verified certifications, and Campus Ambassador @ Bangladesh Economics Olympiad (50+ registrations).</p>
+            </div>
+          </div>
+
+          <div class="cv-preview-buttons">
+            <a href="cv.html" class="tg-btn tg-btn-primary" style="padding: 0.95rem 2.25rem;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+              <span>View Full Curriculum Vitae Page</span>
+            </a>
+            <a href="https://drive.google.com/drive/folders/1A0wxWFheME4iqwdDmXPXaLomrhGNUptt?usp=drive_link" target="_blank" rel="noopener" class="tg-btn tg-btn-outline" style="padding: 0.95rem 2.25rem;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              <span>Download PDF on Google Drive</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         Contact Section (Direct Form with Real Email Delivery)
+         ========================================================================= -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="tg-section-header">
+          <h2 class="tg-section-title">Contact</h2>
+          <div class="tg-divider">
+            <span class="tg-divider-line"></span>
+            <span class="tg-divider-diamond"></span>
+            <span class="tg-divider-line"></span>
+          </div>
+          <p class="tg-section-subtitle">Get in touch for research collaborations, economic consultancy, analytics inquiries, or media production.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left Details Panel -->
+          <div class="contact-info-panel">
+            <p class="contact-lead">
+              Have a project, research paper, data challenge, or creative campaign in mind? Reach out directly or send a message through the form. Every message is delivered straight to my primary inbox.
+            </p>
+
+            <div class="contact-details-list">
+              <div class="contact-detail-row">
+                <div class="contact-icon-box">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                </div>
+                <div class="contact-row-text">
+                  <h4>Location</h4>
+                  <p>Shahbag, Dhaka, Bangladesh</p>
+                </div>
+              </div>
+
+              <div class="contact-detail-row">
+                <div class="contact-icon-box">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                </div>
+                <div class="contact-row-text">
+                  <h4>Email Address</h4>
+                  <p><a href="mailto:inboxashikulislam@gmail.com">inboxashikulislam@gmail.com</a></p>
+                </div>
+              </div>
+
+              <div class="contact-detail-row">
+                <div class="contact-icon-box">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                </div>
+                <div class="contact-row-text">
+                  <h4>Phone / WhatsApp</h4>
+                  <p><a href="tel:+8801753932582">+880 1753-932582</a></p>
+                </div>
+              </div>
+
+              <div class="contact-detail-row">
+                <div class="contact-icon-box">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                </div>
+                <div class="contact-row-text">
+                  <h4>Schedule a Meeting</h4>
+                  <p><a href="http://cal.com/ashikul-islam-khan" target="_blank" rel="noopener">cal.com/ashikul-islam-khan</a></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Contact Form with direct FormSubmit endpoint -->
+          <form class="tg-contact-form" id="contactForm" onsubmit="handleContactSubmit(event)">
+            <!-- FormSubmit direct inbox forwarding fields -->
+            <input type="hidden" name="_subject" id="formSubmitSubject" value="New Portfolio Message for Ashikul Islam Khan">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_autoresponse" value="Thank you for reaching out to Ashikul Islam Khan. I have received your message and will respond shortly.">
+
+            <div class="form-group">
+              <label for="senderName" class="form-label">Your Name</label>
+              <input type="text" name="name" id="senderName" class="form-input" placeholder="e.g. Dr. Alex Morgan" required>
+            </div>
+
+            <div class="form-group">
+              <label for="senderEmail" class="form-label">Your Email</label>
+              <input type="email" name="email" id="senderEmail" class="form-input" placeholder="e.g. alex@institution.org" required>
+            </div>
+
+            <div class="form-group">
+              <label for="msgSubject" class="form-label">Subject</label>
+              <input type="text" name="subject" id="msgSubject" class="form-input" placeholder="Research Collaboration / Analytics Inquiry" required>
+            </div>
+
+            <div class="form-group">
+              <label for="msgContent" class="form-label">Your Message</label>
+              <textarea name="message" id="msgContent" class="form-textarea" placeholder="Describe the scope of work or research opportunity..." required></textarea>
+            </div>
+
+            <button type="submit" id="submitBtn" class="tg-btn tg-btn-primary" style="width: 100%;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+              <span id="submitBtnText">Submit Message to Ashikul</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================================
+       Footer
+       ========================================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <a href="#hero" class="back-to-top-btn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"></polyline></svg>
+        <span>Back to Top</span>
+      </a>
+
+      <div class="footer-socials">
+        <a href="https://github.com/ashikulislamkhan" target="_blank" rel="noopener" class="social-icon-btn" title="GitHub">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+        </a>
+        <a href="https://linkedin.com/in/ashikul-islam-khan" target="_blank" rel="noopener" class="social-icon-btn" title="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+        </a>
+        <a href="https://www.researchgate.net/profile/Ashikul-Islam-Khan" target="_blank" rel="noopener" class="social-icon-btn" title="ResearchGate">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+        </a>
+        <a href="https://scholar.google.com/citations?hl=en&authuser=3&user=39HR9nwAAAAJ" target="_blank" rel="noopener" class="social-icon-btn" title="Google Scholar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+        </a>
+        <a href="mailto:inboxashikulislam@gmail.com" class="social-icon-btn" title="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+        </a>
+      </div>
+
+      <p class="footer-copy">
+        © 2026 Ashikul Islam Khan I Khan Inc. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="liquid-toast" id="liquidToast" role="alert" aria-live="polite">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+    <span id="toastMessage">Action completed</span>
+  </div>
+
+  <!-- BibTeX Modal -->
+  <div class="modal-overlay" id="bibtexModal" onclick="closeBibtexModal(event)">
+    <div class="modal-dialog" onclick="event.stopPropagation()">
+      <div class="modal-head">
+        <h3 id="bibtexModalTitle">BibTeX Citation</h3>
+        <span class="modal-close-btn" onclick="closeBibtexModal()">&times;</span>
+      </div>
+      <div class="modal-code-block" id="bibtexCodeBlock"></div>
+      <div style="display: flex; justify-content: flex-end; gap: 1rem;">
+        <button class="tg-btn tg-btn-outline" onclick="closeBibtexModal()">Close</button>
+        <button class="tg-btn tg-btn-primary" onclick="copyBibtexFromModal()">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+          <span>Copy BibTeX</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Controller (portfolio-data.js & drive-sync.js loaded in <head> for instant Drive sync) -->
+  <script src="app.js?v=20261223"></script>
 </body>
 </html>
