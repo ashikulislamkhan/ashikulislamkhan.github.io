@@ -639,7 +639,15 @@ ul, ol {
   line-height: 1.1;
   text-transform: uppercase;
   color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.hero-legal-name {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--text-secondary);
   margin-bottom: 1.25rem;
+  line-height: 1.5;
 }
 
 .hero-tagline {
@@ -3522,6 +3530,7 @@ if (typeof window !== "undefined") {
           <div class="hero-content">
             <span class="hero-greeting">Hi, I am</span>
             <h1 class="hero-name" id="heroFullName">Ashikul Islam Khan</h1>
+            <p class="hero-legal-name" id="heroLegalName">Legal Name: Md. Ashikul Islam</p>
             
             <div class="hero-tagline" id="heroTagline">
               Final-Year Economics Undergraduate | Development Economics & Policy Research | Business & Data Analytics | Content & Media | Climate Activist
@@ -4081,11 +4090,13 @@ function renderHeroProfile() {
   if (!data) return;
 
   const heroName = document.getElementById("heroFullName");
+  const heroLegalName = document.getElementById("heroLegalName");
   const heroTagline = document.getElementById("heroTagline");
   const heroBio = document.getElementById("heroBio");
   const navBrand = document.getElementById("navBrandName");
 
   if (heroName) heroName.textContent = data.fullName;
+  if (heroLegalName && data.legalName) heroLegalName.textContent = `Legal Name: ${data.legalName}`;
   if (heroTagline) heroTagline.textContent = data.headline;
   if (heroBio) heroBio.textContent = data.summary;
   if (navBrand) navBrand.textContent = data.fullName;

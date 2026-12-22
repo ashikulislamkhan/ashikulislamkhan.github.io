@@ -591,7 +591,15 @@ ul, ol {
   line-height: 1.1;
   text-transform: uppercase;
   color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.hero-legal-name {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--text-secondary);
   margin-bottom: 1.25rem;
+  line-height: 1.5;
 }
 
 .hero-tagline {

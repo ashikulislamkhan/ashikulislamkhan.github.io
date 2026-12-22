@@ -102,11 +102,13 @@ function renderHeroProfile() {
   if (!data) return;
 
   const heroName = document.getElementById("heroFullName");
+  const heroLegalName = document.getElementById("heroLegalName");
   const heroTagline = document.getElementById("heroTagline");
   const heroBio = document.getElementById("heroBio");
   const navBrand = document.getElementById("navBrandName");
 
   if (heroName) heroName.textContent = data.fullName;
+  if (heroLegalName && data.legalName) heroLegalName.textContent = `Legal Name: ${data.legalName}`;
   if (heroTagline) heroTagline.textContent = data.headline;
   if (heroBio) heroBio.textContent = data.summary;
   if (navBrand) navBrand.textContent = data.fullName;
