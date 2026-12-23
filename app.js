@@ -25,8 +25,12 @@ document.addEventListener("DOMContentLoaded", () => {
   // 3. Setup Scroll Observers for Active Nav Link
   setupNavScrollObserver();
 
-  // 4. Keep portfolio filter in sync with URL hash (#research, #projects, #media)
+  // 4. Keep portfolio filter in sync with URL hash (#research, #data, #projects, #media, #design)
   window.addEventListener("hashchange", () => {
+    if ((window.location.hash || "").toLowerCase() === "#design") {
+      window.location.replace(DESIGN_PORTFOLIO_URL);
+      return;
+    }
     if (document.getElementById("portfolioGridContainer")) {
       const hashFilter = getRequestedPortfolioFilter();
       if (hashFilter) filterPortfolio(hashFilter, false);
@@ -234,13 +238,28 @@ function renderExperience() {
 // -------------------------------------------------------------------------
 // 6. Portfolio Filter & Render Controller
 // -------------------------------------------------------------------------
+const DESIGN_PORTFOLIO_URL = "https://mdabutalha.my.canva.site/ashikul-islam-khan-portfolio";
+
+function openDesignPortfolio(event) {
+  if (event) event.preventDefault();
+  window.location.href = DESIGN_PORTFOLIO_URL;
+}
+
 function getRequestedPortfolioFilter() {
   const allowed = ["all", "research", "data", "projects", "media"];
   const params = new URLSearchParams(window.location.search);
   const tabParam = (params.get("tab") || "").toLowerCase();
+  if (tabParam === "design") {
+    window.location.replace(DESIGN_PORTFOLIO_URL);
+    return null;
+  }
   if (allowed.includes(tabParam)) return tabParam;
 
   const hash = (window.location.hash || "").replace(/^#/, "").toLowerCase();
+  if (hash === "design") {
+    window.location.replace(DESIGN_PORTFOLIO_URL);
+    return null;
+  }
   if (allowed.includes(hash)) return hash;
   return null;
 }
@@ -258,7 +277,7 @@ function updatePortfolioFilterCounts() {
     research: `Research Papers (${rCount})`,
     data: dCount > 0 ? `Business & Data (${dCount})` : "Business & Data",
     projects: `Software & Code (${pCount})`,
-    media: `Creative & Media (${mCount})`
+    media: `Media (${mCount})`
   };
 
   document.querySelectorAll(".filter-btn").forEach(btn => {
@@ -424,7 +443,7 @@ function renderPortfolio(filterKey) {
     });
   }
 
-  // 3. Creative & Media Works (Branding, Graphic Design & Video Campaigns)
+  // 4. Media Works (Branding, Graphic Design & Video Campaigns)
   if (filterKey === "all" || filterKey === "media") {
     media.forEach(item => {
       const isDesign = item.type === "design";
@@ -436,7 +455,7 @@ function renderPortfolio(filterKey) {
       cardsHtml.push(`
         <article class="project-card">
           <div class="project-card-header">
-            <span class="project-tag">${item.category || "Creative & Media"}</span>
+            <span class="project-tag">${item.category || "Media"}</span>
             <span class="project-status">${item.year}</span>
           </div>
           <div class="project-card-body">

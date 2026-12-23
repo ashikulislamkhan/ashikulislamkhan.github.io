@@ -3,6 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>
+    (function () {
+      var hash = (window.location.hash || "").toLowerCase();
+      var params = new URLSearchParams(window.location.search);
+      if (hash === "#design" || (params.get("tab") || "").toLowerCase() === "design") {
+        window.location.replace("https://mdabutalha.my.canva.site/ashikul-islam-khan-portfolio");
+      }
+    })();
+  </script>
   <title>Portfolio | Md. Ashikul Islam (Ashikul Islam Khan)</title>
   <meta name="description" content="Portfolio of Md. Ashikul Islam (Ashikul Islam Khan) — Final-Year Economics Undergraduate | Development Economics & Policy Research | Business & Data Analytics | Content & Media | Climate Activist. Browse published research papers, web applications, conference branding, and video campaigns.">
   <meta name="keywords" content="Ashikul Islam Khan Portfolio, Md. Ashikul Islam, Research Papers, Econometrics, Policy Research, Energy Justice, KonVert, FrameFuse, AirShare, A2Y, PPSRF Graphic Design, Bangladesh Economics Summit, Video Production, University of Dhaka">
@@ -36,7 +45,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="../styles.css?v=20261223e">
+  <link rel="stylesheet" href="../styles.css?v=20261224">
 </head>
 <body>
 
@@ -91,7 +100,7 @@
   </header>
 
   <!-- =========================================================================
-       Dedicated Portfolio Subpage (Research Papers, Software & Code, Creative & Media)
+       Dedicated Portfolio Subpage (Research Papers, Business & Data, Software & Code, Media, Design & Creatives)
        ========================================================================= -->
   <main class="cv-page-wrap">
     <section class="section" id="portfolio" style="padding-top: 1.5rem; padding-bottom: 2rem;">
@@ -130,7 +139,8 @@
           <button class="filter-btn" data-filter="research" onclick="filterPortfolio('research')">Research Papers</button>
           <button class="filter-btn" data-filter="data" onclick="filterPortfolio('data')">Business &amp; Data</button>
           <button class="filter-btn" data-filter="projects" onclick="filterPortfolio('projects')">Software &amp; Code</button>
-          <button class="filter-btn" data-filter="media" onclick="filterPortfolio('media')">Creative &amp; Media</button>
+          <button class="filter-btn" data-filter="media" onclick="filterPortfolio('media')">Media</button>
+          <a href="#design" class="filter-btn" data-filter="design" onclick="openDesignPortfolio(event)">Design &amp; Creatives &#8599;</a>
         </div>
 
         <!-- Dynamic Portfolio Grid (Rendered from PORTFOLIO_DATA by app.js) -->
@@ -200,7 +210,7 @@
   </div>
 
   <!-- Portfolio Data Store & Controller -->
-  <script src="../portfolio-data.js?v=20261223e"></script>
-  <script src="../app.js?v=20261223e"></script>
+  <script src="../portfolio-data.js?v=20261224"></script>
+  <script src="../app.js?v=20261224"></script>
 </body>
 </html>

@@ -1172,6 +1172,10 @@ ul, ol {
 }
 
 .filter-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
   font-family: var(--font-heading);
   font-size: 0.82rem;
   font-weight: 700;
@@ -1182,6 +1186,8 @@ ul, ol {
   border-radius: var(--radius-sm);
   background-color: var(--bg-card);
   color: var(--text-secondary);
+  text-decoration: none;
+  cursor: pointer;
   transition: all var(--transition-fast);
 }
 

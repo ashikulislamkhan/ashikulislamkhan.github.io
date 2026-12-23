@@ -16,7 +16,7 @@ Built based on the iconic **Tomasz Gajda Figma Community Portfolio Template** (`
 - **Direct Form Email Delivery to `inboxashikulislam@gmail.com`**: Integrated via FormSubmit AJAX service so inquiries sent through the contact form are dispatched immediately to Ashikul's primary email address with mailto fallback.
 - **Top-Right Dark/Light Mode Switcher**: Dedicated theme switcher icon that smoothly transitions between Daylight and Dusk (dark) modes with persistent state in `localStorage`.
 - **Categorized Skills Matrix**: Clean grouped competency cards for *Research & Economics*, *Technical Skills*, *Creative & Design Skills*, and *Professional Skills*.
-- **Interactive Portfolio Showcase**: Filter tabs for *All Works*, *Research Papers*, *Software & Code*, and *Creative & Media* with working links to ResearchGate, live web platforms, GitHub, YouTube videos, and Google Drive conference assets.
+- **Interactive Portfolio Showcase**: Filter tabs for *All Works*, *Research Papers*, *Business & Data* (`#data`), *Software & Code*, *Media*, and *Design & Creatives* (`#design` redirecting directly to the Canva design portfolio).
 - **100% Dynamic & Editable from GitHub**: All content is separated into [`portfolio-data.js`](portfolio-data.js).
 
 ---
