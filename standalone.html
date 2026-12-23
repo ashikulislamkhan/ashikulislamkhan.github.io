@@ -4318,7 +4318,7 @@ const DESIGN_PORTFOLIO_URL = "https://mdabutalha.my.canva.site/ashikul-islam-kha
 
 function openDesignPortfolio(event) {
   if (event) event.preventDefault();
-  window.location.href = DESIGN_PORTFOLIO_URL;
+  window.open(DESIGN_PORTFOLIO_URL, "_blank", "noopener,noreferrer");
 }
 
 function getRequestedPortfolioFilter() {
