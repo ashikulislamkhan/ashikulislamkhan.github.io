@@ -1,16 +1,205 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="refresh" content="0; url=https://ashikulislamkhan.github.io/">
-  <link rel="canonical" href="https://ashikulislamkhan.github.io/">
-  <title>Redirecting to Ashikul Islam Khan Portfolio</title>
-  <script>
-    window.location.replace("https://ashikulislamkhan.github.io/" + (window.location.hash || ""));
+  <title>Portfolio | Md. Ashikul Islam (Ashikul Islam Khan)</title>
+  <meta name="description" content="Portfolio of Md. Ashikul Islam (Ashikul Islam Khan) — Final-Year Economics Undergraduate | Development Economics & Policy Research | Business & Data Analytics | Content & Media | Climate Activist. Browse published research papers, web applications, conference branding, and video campaigns.">
+  <meta name="keywords" content="Ashikul Islam Khan Portfolio, Md. Ashikul Islam, Research Papers, Econometrics, Policy Research, Energy Justice, KonVert, FrameFuse, AirShare, A2Y, PPSRF Graphic Design, Bangladesh Economics Summit, Video Production, University of Dhaka">
+  <link rel="canonical" href="https://ashikulislamkhan.github.io/portfolio/">
+
+  <!-- Open Graph / Social SEO -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Portfolio | Md. Ashikul Islam (Ashikul Islam Khan)">
+  <meta property="og:description" content="Published policy papers, econometric research, web applications, conference branding, and video production campaigns by Ashikul Islam Khan.">
+  <meta property="og:url" content="https://ashikulislamkhan.github.io/portfolio/">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Portfolio | Ashikul Islam Khan",
+    "url": "https://ashikulislamkhan.github.io/portfolio/",
+    "description": "Published policy papers, econometric research, software projects, graphic design branding, and video productions by Md. Ashikul Islam (Ashikul Islam Khan).",
+    "author": {
+      "@type": "Person",
+      "name": "Md. Ashikul Islam",
+      "alternateName": "Ashikul Islam Khan",
+      "url": "https://ashikulislamkhan.github.io/"
+    }
+  }
   </script>
+
+  <!-- Tomasz Gajda Typography: Montserrat & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../styles.css?v=20261223c">
 </head>
-<body style="background:#121212; color:#fff; font-family:Montserrat,sans-serif; text-align:center; padding-top:20vh;">
-  <p>Moved to <a href="https://ashikulislamkhan.github.io/" style="color:#3b82f6;">https://ashikulislamkhan.github.io/</a></p>
+<body>
+
+  <!-- =========================================================================
+       Navigation Header
+       ========================================================================= -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="../index.html" class="nav-brand">
+        <div class="brand-monogram">AK</div>
+        <div class="brand-text">
+          <span class="brand-title" id="navBrandName">Ashikul Islam Khan</span>
+          <span class="brand-subtitle">University of Dhaka · Economics</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Menu -->
+      <nav class="nav-menu" id="navMenu">
+        <a href="../index.html" class="nav-link">Home</a>
+        <a href="../index.html#about" class="nav-link">About me</a>
+        <a href="../index.html#skills" class="nav-link">Skills</a>
+        <a href="../index.html#experience" class="nav-link">Experience</a>
+        <a href="./" class="nav-link nav-link-badge active">Portfolio</a>
+        <a href="../cv.html" class="nav-link nav-link-badge">Curriculum Vitae</a>
+        <a href="../index.html#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- Nav Actions: Theme Switcher on Top Right -->
+      <div class="nav-actions">
+        <button class="theme-switch-btn" id="themeToggleBtn" onclick="toggleThemeMode()" title="Switch Light / Dark Theme" aria-label="Toggle Theme">
+          <svg id="themeIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+
+        <!-- Mobile Nav Hamburger -->
+        <button class="mobile-nav-toggle" id="mobileNavToggle" onclick="toggleMobileNav()" aria-label="Open Navigation Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================================
+       Dedicated Portfolio Subpage (Research Papers, Software & Code, Creative & Media)
+       ========================================================================= -->
+  <main class="cv-page-wrap">
+    <section class="section" id="portfolio" style="padding-top: 1.5rem; padding-bottom: 2rem;">
+      <div class="container">
+        <div class="tg-section-header" style="margin-bottom: 2.5rem;">
+          <h1 class="tg-section-title">Portfolio</h1>
+          <div class="tg-divider">
+            <span class="tg-divider-line"></span>
+            <span class="tg-divider-diamond"></span>
+            <span class="tg-divider-line"></span>
+          </div>
+          <p class="tg-section-subtitle">Published policy papers, econometric research, live web applications, conference branding, and multimedia productions.</p>
+        </div>
+
+        <!-- Quick Navigation Action Banner -->
+        <div class="cv-action-banner" style="margin-bottom: 2.75rem;">
+          <div class="cv-banner-info">
+            <span class="cv-banner-title">Selected Works Archive</span>
+            <span class="cv-banner-desc">Filter across economic research papers, interactive software tools, conference branding, and video campaigns.</span>
+          </div>
+          <div class="cv-banner-actions">
+            <a href="../index.html" class="tg-btn tg-btn-outline" style="padding: 0.65rem 1.15rem;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+              <span>Back to Home</span>
+            </a>
+            <a href="../cv.html" class="tg-btn tg-btn-primary" style="padding: 0.65rem 1.25rem;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+              <span>Curriculum Vitae</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Interactive Filter Tabs -->
+        <div class="portfolio-filters" role="tablist" aria-label="Filter Portfolio Works">
+          <button class="filter-btn active" data-filter="all" onclick="filterPortfolio('all')">All Works</button>
+          <button class="filter-btn" data-filter="research" onclick="filterPortfolio('research')">Research Papers</button>
+          <button class="filter-btn" data-filter="projects" onclick="filterPortfolio('projects')">Software &amp; Code</button>
+          <button class="filter-btn" data-filter="media" onclick="filterPortfolio('media')">Creative &amp; Media</button>
+        </div>
+
+        <!-- Dynamic Portfolio Grid (Rendered from PORTFOLIO_DATA by app.js) -->
+        <div class="portfolio-grid" id="portfolioGridContainer">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================================
+       Footer
+       ========================================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <a href="#" class="back-to-top-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'}); return false;">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"></polyline></svg>
+        <span>Back to Top</span>
+      </a>
+
+      <div class="footer-socials">
+        <a href="https://github.com/ashikulislamkhan" target="_blank" rel="noopener" class="social-icon-btn" title="GitHub">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/ashikul-islam-khan/" target="_blank" rel="noopener" class="social-icon-btn" title="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+        </a>
+        <a href="https://www.researchgate.net/profile/Ashikul-Islam-Khan" target="_blank" rel="noopener" class="social-icon-btn" title="ResearchGate">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+        </a>
+        <a href="https://scholar.google.com/citations?hl=en&authuser=3&user=39HR9nwAAAAJ" target="_blank" rel="noopener" class="social-icon-btn" title="Google Scholar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+        </a>
+        <a href="mailto:inboxashikulislam@gmail.com" class="social-icon-btn" title="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+        </a>
+      </div>
+
+      <p class="footer-copy">
+        © 2026 Ashikul Islam Khan I Khan Inc. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="liquid-toast" id="liquidToast" role="alert" aria-live="polite">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+    <span id="toastMessage">Action completed</span>
+  </div>
+
+  <!-- BibTeX Citation Modal -->
+  <div class="modal-overlay" id="bibtexModal" onclick="closeBibtexModal(event)">
+    <div class="modal-dialog" onclick="event.stopPropagation()">
+      <div class="modal-head">
+        <h3 id="bibtexModalTitle">BibTeX Citation</h3>
+        <span class="modal-close-btn" onclick="closeBibtexModal()">&times;</span>
+      </div>
+      <div class="modal-code-block" id="bibtexCodeBlock"></div>
+      <div style="display: flex; justify-content: flex-end; gap: 1rem;">
+        <button class="tg-btn tg-btn-outline" onclick="closeBibtexModal()">Close</button>
+        <button class="tg-btn tg-btn-primary" onclick="copyBibtexFromModal()">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+          <span>Copy BibTeX</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Portfolio Data Store & Controller -->
+  <script src="../portfolio-data.js?v=20261223c"></script>
+  <script src="../app.js?v=20261223c"></script>
 </body>
 </html>

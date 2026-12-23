@@ -3,6 +3,7 @@
 > **Final-Year Economics Undergraduate | Development Economics & Policy Research | Business & Data Analytics | Content & Media | Climate Activist**  
 > *Department of Economics, University of Dhaka*  
 > **Live Site:** [https://ashikulislamkhan.github.io/](https://ashikulislamkhan.github.io/)  
+> **Portfolio:** [https://ashikulislamkhan.github.io/portfolio/](https://ashikulislamkhan.github.io/portfolio/)  
 > **Curriculum Vitae:** [https://ashikulislamkhan.github.io/cv.html](https://ashikulislamkhan.github.io/cv.html)
 
 ---

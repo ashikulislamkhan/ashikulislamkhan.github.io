@@ -314,18 +314,19 @@ ul, ol {
 .nav-menu {
   display: flex;
   align-items: center;
-  gap: 1.75rem;
+  gap: 1.25rem;
 }
 
 .nav-link {
   font-family: var(--font-heading);
-  font-size: 0.82rem;
+  font-size: 0.8rem;
   font-weight: 600;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--text-secondary);
   position: relative;
   padding: 0.5rem 0;
+  white-space: nowrap;
 }
 
 .nav-link::after {
@@ -1414,6 +1415,21 @@ ul, ol {
   padding: 1.5rem;
 }
 
+.cv-highlight-link {
+  display: block;
+  transition: border-color var(--transition-fast), background-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.cv-highlight-link:hover {
+  border-color: var(--border-primary);
+  background-color: var(--bg-card-hover);
+  transform: translateY(-2px);
+}
+
+.cv-highlight-link:hover h4 {
+  color: var(--accent-electric);
+}
+
 .cv-highlight-box h4 {
   font-family: var(--font-heading);
   font-size: 0.88rem;
@@ -2160,7 +2176,7 @@ ul, ol {
   }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 960px) {
   .nav-menu {
     display: none;
     position: absolute;
@@ -2182,6 +2198,9 @@ ul, ol {
   .mobile-nav-toggle {
     display: flex;
   }
+}
+
+@media (max-width: 768px) {
 
   .hero-name {
     font-size: 2.35rem;
@@ -3459,7 +3478,7 @@ if (typeof window !== "undefined") {
         <a href="#about" class="nav-link">About me</a>
         <a href="#skills" class="nav-link">Skills</a>
         <a href="#experience" class="nav-link">Experience</a>
-        <a href="#portfolio" class="nav-link">Portfolio</a>
+        <a href="portfolio/" class="nav-link nav-link-badge">Portfolio</a>
         <a href="cv.html" class="nav-link nav-link-badge">Curriculum Vitae</a>
         <a href="#contact" class="nav-link">Contact</a>
       </nav>
@@ -3741,7 +3760,7 @@ if (typeof window !== "undefined") {
     </section>
 
     <!-- =========================================================================
-         Portfolio Section (Recent Work, Research Papers, Apps & Media)
+         Portfolio Showcase Section (Links to Dedicated Subpage /portfolio/)
          ========================================================================= -->
     <section class="section" id="portfolio">
       <div class="container">
@@ -3752,20 +3771,43 @@ if (typeof window !== "undefined") {
             <span class="tg-divider-diamond"></span>
             <span class="tg-divider-line"></span>
           </div>
-          <p class="tg-section-subtitle">Published policy papers, econometric research, software projects, and multimedia productions.</p>
+          <p class="tg-section-subtitle">Published policy papers, econometric research, live web applications, conference branding, and multimedia productions.</p>
         </div>
 
-        <!-- Filter Buttons -->
-        <div class="portfolio-filters">
-          <button class="filter-btn active" onclick="filterPortfolio('all')">All Works</button>
-          <button class="filter-btn" onclick="filterPortfolio('research')">Research Papers</button>
-          <button class="filter-btn" onclick="filterPortfolio('projects')">Software & Code</button>
-          <button class="filter-btn" onclick="filterPortfolio('media')">Creative & Media</button>
-        </div>
+        <div class="cv-preview-card">
+          <p class="cv-preview-lead">
+            Browse the complete archive of my academic manuscripts (with ResearchGate links and BibTeX citations), live client-side web applications, national conference visual identities, and promotional video campaigns.
+          </p>
 
-        <!-- Dynamic Grid -->
-        <div class="portfolio-grid" id="portfolioGridContainer">
-          <!-- Rendered dynamically by app.js -->
+          <div class="cv-preview-highlights">
+            <a href="portfolio/#research" class="cv-highlight-box cv-highlight-link">
+              <h4>Research Papers (3) &#8599;</h4>
+              <p>Published energy justice conference paper (CAB 2025), 27-year inflation targeting analysis, and Cuban development study.</p>
+            </a>
+            <a href="portfolio/#projects" class="cv-highlight-box cv-highlight-link">
+              <h4>Software &amp; Code (4) &#8599;</h4>
+              <p>Live web tools built with WebAssembly, HTML5 Canvas, and JavaScript: KonVert, FrameFuse, AirShare, and A2Y.</p>
+            </a>
+            <a href="portfolio/#media" class="cv-highlight-box cv-highlight-link">
+              <h4>Branding &amp; Print (2) &#8599;</h4>
+              <p>80+ visual identity and print collateral assets for PPSRF's 1st Political Science Conference &amp; World Democracy Congress.</p>
+            </a>
+            <a href="portfolio/#media" class="cv-highlight-box cv-highlight-link">
+              <h4>Video Campaigns (7) &#8599;</h4>
+              <p>Directed, filmed, and edited flagship promos for Bangladesh Economics Summit, EconQuest, ECC, and ECA.</p>
+            </a>
+          </div>
+
+          <div class="cv-preview-buttons">
+            <a href="portfolio/" class="tg-btn tg-btn-primary" style="padding: 0.95rem 2.25rem;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+              <span>View Full Portfolio Page</span>
+            </a>
+            <a href="portfolio/#research" class="tg-btn tg-btn-outline" style="padding: 0.95rem 2.25rem;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+              <span>Browse Research Papers</span>
+            </a>
+          </div>
         </div>
       </div>
     </section>
@@ -4008,12 +4050,20 @@ document.addEventListener("DOMContentLoaded", () => {
   renderHeroProfile();
   renderCompetencies();
   renderExperience();
-  renderPortfolio("all");
+  initPortfolioSection();
 
   // 3. Setup Scroll Observers for Active Nav Link
   setupNavScrollObserver();
 
-  // 4. Close modal on Escape key
+  // 4. Keep portfolio filter in sync with URL hash (#research, #projects, #media)
+  window.addEventListener("hashchange", () => {
+    if (document.getElementById("portfolioGridContainer")) {
+      const hashFilter = getRequestedPortfolioFilter();
+      if (hashFilter) filterPortfolio(hashFilter, false);
+    }
+  });
+
+  // 5. Close modal on Escape key
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") closeBibtexModal();
   });
@@ -4214,7 +4264,47 @@ function renderExperience() {
 // -------------------------------------------------------------------------
 // 6. Portfolio Filter & Render Controller
 // -------------------------------------------------------------------------
-function filterPortfolio(filterKey) {
+function getRequestedPortfolioFilter() {
+  const allowed = ["all", "research", "projects", "media"];
+  const params = new URLSearchParams(window.location.search);
+  const tabParam = (params.get("tab") || "").toLowerCase();
+  if (allowed.includes(tabParam)) return tabParam;
+
+  const hash = (window.location.hash || "").replace(/^#/, "").toLowerCase();
+  if (allowed.includes(hash)) return hash;
+  return null;
+}
+
+function updatePortfolioFilterCounts() {
+  if (typeof window.PORTFOLIO_DATA === "undefined") return;
+  const rCount = (window.PORTFOLIO_DATA.researchWorks || []).length;
+  const pCount = (window.PORTFOLIO_DATA.projects || []).length;
+  const mCount = (window.PORTFOLIO_DATA.creativeWorks || []).length;
+  const allCount = rCount + pCount + mCount;
+
+  const labels = {
+    all: `All Works (${allCount})`,
+    research: `Research Papers (${rCount})`,
+    projects: `Software & Code (${pCount})`,
+    media: `Creative & Media (${mCount})`
+  };
+
+  document.querySelectorAll(".filter-btn").forEach(btn => {
+    const key = btn.getAttribute("data-filter");
+    if (key && labels[key]) {
+      btn.textContent = labels[key];
+    }
+  });
+}
+
+function initPortfolioSection() {
+  if (!document.getElementById("portfolioGridContainer")) return;
+  updatePortfolioFilterCounts();
+  const initialFilter = getRequestedPortfolioFilter() || "all";
+  filterPortfolio(initialFilter, false);
+}
+
+function filterPortfolio(filterKey, updateHash = true) {
   activePortfolioFilter = filterKey;
 
   // Update filter buttons UI
@@ -4222,9 +4312,14 @@ function filterPortfolio(filterKey) {
     btn.classList.remove("active");
   });
   const clickedBtn = Array.from(document.querySelectorAll(".filter-btn")).find(
-    btn => btn.getAttribute("onclick")?.includes(filterKey)
+    btn => btn.getAttribute("data-filter") === filterKey || btn.getAttribute("onclick")?.includes(filterKey)
   );
   if (clickedBtn) clickedBtn.classList.add("active");
+
+  if (updateHash && window.history && typeof window.history.replaceState === "function") {
+    const targetHash = filterKey === "all" ? "" : `#${filterKey}`;
+    window.history.replaceState(null, "", window.location.pathname + window.location.search + targetHash);
+  }
 
   renderPortfolio(filterKey);
 }

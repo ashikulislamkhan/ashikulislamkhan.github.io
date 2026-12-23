@@ -20,12 +20,20 @@ document.addEventListener("DOMContentLoaded", () => {
   renderHeroProfile();
   renderCompetencies();
   renderExperience();
-  renderPortfolio("all");
+  initPortfolioSection();
 
   // 3. Setup Scroll Observers for Active Nav Link
   setupNavScrollObserver();
 
-  // 4. Close modal on Escape key
+  // 4. Keep portfolio filter in sync with URL hash (#research, #projects, #media)
+  window.addEventListener("hashchange", () => {
+    if (document.getElementById("portfolioGridContainer")) {
+      const hashFilter = getRequestedPortfolioFilter();
+      if (hashFilter) filterPortfolio(hashFilter, false);
+    }
+  });
+
+  // 5. Close modal on Escape key
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") closeBibtexModal();
   });
@@ -226,7 +234,47 @@ function renderExperience() {
 // -------------------------------------------------------------------------
 // 6. Portfolio Filter & Render Controller
 // -------------------------------------------------------------------------
-function filterPortfolio(filterKey) {
+function getRequestedPortfolioFilter() {
+  const allowed = ["all", "research", "projects", "media"];
+  const params = new URLSearchParams(window.location.search);
+  const tabParam = (params.get("tab") || "").toLowerCase();
+  if (allowed.includes(tabParam)) return tabParam;
+
+  const hash = (window.location.hash || "").replace(/^#/, "").toLowerCase();
+  if (allowed.includes(hash)) return hash;
+  return null;
+}
+
+function updatePortfolioFilterCounts() {
+  if (typeof window.PORTFOLIO_DATA === "undefined") return;
+  const rCount = (window.PORTFOLIO_DATA.researchWorks || []).length;
+  const pCount = (window.PORTFOLIO_DATA.projects || []).length;
+  const mCount = (window.PORTFOLIO_DATA.creativeWorks || []).length;
+  const allCount = rCount + pCount + mCount;
+
+  const labels = {
+    all: `All Works (${allCount})`,
+    research: `Research Papers (${rCount})`,
+    projects: `Software & Code (${pCount})`,
+    media: `Creative & Media (${mCount})`
+  };
+
+  document.querySelectorAll(".filter-btn").forEach(btn => {
+    const key = btn.getAttribute("data-filter");
+    if (key && labels[key]) {
+      btn.textContent = labels[key];
+    }
+  });
+}
+
+function initPortfolioSection() {
+  if (!document.getElementById("portfolioGridContainer")) return;
+  updatePortfolioFilterCounts();
+  const initialFilter = getRequestedPortfolioFilter() || "all";
+  filterPortfolio(initialFilter, false);
+}
+
+function filterPortfolio(filterKey, updateHash = true) {
   activePortfolioFilter = filterKey;
 
   // Update filter buttons UI
@@ -234,9 +282,14 @@ function filterPortfolio(filterKey) {
     btn.classList.remove("active");
   });
   const clickedBtn = Array.from(document.querySelectorAll(".filter-btn")).find(
-    btn => btn.getAttribute("onclick")?.includes(filterKey)
+    btn => btn.getAttribute("data-filter") === filterKey || btn.getAttribute("onclick")?.includes(filterKey)
   );
   if (clickedBtn) clickedBtn.classList.add("active");
+
+  if (updateHash && window.history && typeof window.history.replaceState === "function") {
+    const targetHash = filterKey === "all" ? "" : `#${filterKey}`;
+    window.history.replaceState(null, "", window.location.pathname + window.location.search + targetHash);
+  }
 
   renderPortfolio(filterKey);
 }
