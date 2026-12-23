@@ -1198,6 +1198,54 @@ ul, ol {
   gap: 2rem;
 }
 
+.portfolio-empty-state {
+  grid-column: 1 / -1;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-medium);
+  border-radius: var(--radius-md);
+  padding: 4rem 2rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.portfolio-empty-icon {
+  width: 52px;
+  height: 52px;
+  border: 2px solid var(--border-primary);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-primary);
+  margin-bottom: 0.25rem;
+}
+
+.portfolio-empty-icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.portfolio-empty-state h3 {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-primary);
+}
+
+.portfolio-empty-state p {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  max-width: 520px;
+  line-height: 1.65;
+  margin-bottom: 0.5rem;
+}
+
 .project-card {
   background-color: var(--bg-card);
   border: 1px solid var(--border-medium);

@@ -278,7 +278,22 @@ const PORTFOLIO_DATA = {
   ],
 
   // -----------------------------------------------------------------------
-  // 6. APPLICATIONS BUILT (Software / Code Projects)
+  // 6. BUSINESS & DATA ANALYTICS WORKS (Dashboards, SQL, Python, Case Studies)
+  // -----------------------------------------------------------------------
+  // Add entries here anytime in this format:
+  // {
+  //   title: "Project Title",
+  //   category: "Business & Data",
+  //   year: "2026",
+  //   role: "Data Analysis · SQL / Python / Power BI",
+  //   description: "Summary of analytical findings and business impact.",
+  //   stack: ["SQL", "Python", "Power BI", "Excel"],
+  //   link: "https://..."
+  // }
+  businessDataWorks: [],
+
+  // -----------------------------------------------------------------------
+  // 7. APPLICATIONS BUILT (Software / Code Projects)
   // -----------------------------------------------------------------------
   projects: [
     {

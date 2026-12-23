@@ -235,7 +235,7 @@ function renderExperience() {
 // 6. Portfolio Filter & Render Controller
 // -------------------------------------------------------------------------
 function getRequestedPortfolioFilter() {
-  const allowed = ["all", "research", "projects", "media"];
+  const allowed = ["all", "research", "data", "projects", "media"];
   const params = new URLSearchParams(window.location.search);
   const tabParam = (params.get("tab") || "").toLowerCase();
   if (allowed.includes(tabParam)) return tabParam;
@@ -248,13 +248,15 @@ function getRequestedPortfolioFilter() {
 function updatePortfolioFilterCounts() {
   if (typeof window.PORTFOLIO_DATA === "undefined") return;
   const rCount = (window.PORTFOLIO_DATA.researchWorks || []).length;
+  const dCount = (window.PORTFOLIO_DATA.businessDataWorks || []).length;
   const pCount = (window.PORTFOLIO_DATA.projects || []).length;
   const mCount = (window.PORTFOLIO_DATA.creativeWorks || []).length;
-  const allCount = rCount + pCount + mCount;
+  const allCount = rCount + dCount + pCount + mCount;
 
   const labels = {
     all: `All Works (${allCount})`,
     research: `Research Papers (${rCount})`,
+    data: dCount > 0 ? `Business & Data (${dCount})` : "Business & Data",
     projects: `Software & Code (${pCount})`,
     media: `Creative & Media (${mCount})`
   };
@@ -299,6 +301,7 @@ function renderPortfolio(filterKey) {
   if (!container || typeof window.PORTFOLIO_DATA === "undefined") return;
 
   const research = window.PORTFOLIO_DATA.researchWorks || [];
+  const businessData = window.PORTFOLIO_DATA.businessDataWorks || [];
   const projects = window.PORTFOLIO_DATA.projects || [];
   const media = window.PORTFOLIO_DATA.creativeWorks || [];
 
@@ -340,7 +343,54 @@ function renderPortfolio(filterKey) {
     });
   }
 
-  // 2. Software Applications
+  // 2. Business & Data Analytics Works
+  if (filterKey === "all" || filterKey === "data") {
+    if (businessData.length > 0) {
+      businessData.forEach(item => {
+        cardsHtml.push(`
+          <article class="project-card">
+            <div class="project-card-header">
+              <span class="project-tag">${item.category || "Business & Data"}</span>
+              <span class="project-status">${item.year || "Analytics"}</span>
+            </div>
+            <div class="project-card-body">
+              <h3 class="project-title">${item.title}</h3>
+              ${item.role ? `<div style="font-size: 0.82rem; font-weight: 700; color: var(--accent-electric); margin-bottom: 0.75rem;">${item.role}</div>` : ""}
+              <p class="project-desc">${item.description}</p>
+              ${item.stack && item.stack.length ? `
+                <div class="project-tech-stack">
+                  ${item.stack.map(st => `<span class="tech-tag">${st}</span>`).join("")}
+                </div>
+              ` : ""}
+              ${item.link ? `
+                <div class="project-card-actions">
+                  <a href="${item.link}" target="_blank" rel="noopener" class="btn-card-action btn-accent" style="width: 100%;" title="Open ${item.title}">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                    <span>View Case Study</span>
+                  </a>
+                </div>
+              ` : ""}
+            </div>
+          </article>
+        `);
+      });
+    } else if (filterKey === "data") {
+      cardsHtml.push(`
+        <div class="portfolio-empty-state">
+          <div class="portfolio-empty-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+          </div>
+          <h3>Business &amp; Data</h3>
+          <p>Business analytics case studies, Power BI dashboards, SQL analyses, and Python data projects will be published here soon.</p>
+          <button class="tg-btn tg-btn-outline" onclick="filterPortfolio('all')" style="padding: 0.75rem 1.5rem;">
+            <span>Browse All Works</span>
+          </button>
+        </div>
+      `);
+    }
+  }
+
+  // 3. Software Applications
   if (filterKey === "all" || filterKey === "projects") {
     projects.forEach(item => {
       cardsHtml.push(`
