@@ -326,43 +326,7 @@ function renderPortfolio(filterKey) {
 
   let cardsHtml = [];
 
-  // 1. Research Papers
-  if (filterKey === "all" || filterKey === "research") {
-    research.forEach(item => {
-      cardsHtml.push(`
-        <article class="project-card">
-          <div class="project-card-header">
-            <span class="project-tag">Research Paper</span>
-            <span class="project-status">${item.status}</span>
-          </div>
-          <div class="project-card-body">
-            <h3 class="project-title">${item.title}</h3>
-            <div style="font-size: 0.82rem; font-weight: 700; color: var(--text-muted); margin-bottom: 0.75rem;">
-              ${item.genre}
-            </div>
-            <p class="project-desc">${item.description}</p>
-            <div class="project-tech-stack">
-              <span class="tech-tag">Econometrics</span>
-              <span class="tech-tag">Policy Research</span>
-              <span class="tech-tag">University of Dhaka</span>
-            </div>
-            <div class="project-card-actions">
-              <a href="${item.link}" target="_blank" rel="noopener" class="btn-card-action btn-accent" title="Read paper on ResearchGate">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-                <span>ResearchGate</span>
-              </a>
-              <button onclick="openBibtexModal('${item.id}')" class="btn-card-action" title="View & Copy BibTeX citation">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path><rect x="8" y="2" width="8" height="4" rx="1" ry="1"></rect></svg>
-                <span>BibTeX</span>
-              </button>
-            </div>
-          </div>
-        </article>
-      `);
-    });
-  }
-
-  // 2. Business & Data Analytics Works
+  // 1. Business & Data Analytics Works
   if (filterKey === "all" || filterKey === "data") {
     if (businessData.length > 0) {
       businessData.forEach(item => {
@@ -419,6 +383,42 @@ function renderPortfolio(filterKey) {
         </div>
       `);
     }
+  }
+
+  // 2. Research Papers
+  if (filterKey === "all" || filterKey === "research") {
+    research.forEach(item => {
+      cardsHtml.push(`
+        <article class="project-card">
+          <div class="project-card-header">
+            <span class="project-tag">Research Paper</span>
+            <span class="project-status">${item.status}</span>
+          </div>
+          <div class="project-card-body">
+            <h3 class="project-title">${item.title}</h3>
+            <div style="font-size: 0.82rem; font-weight: 700; color: var(--text-muted); margin-bottom: 0.75rem;">
+              ${item.genre}
+            </div>
+            <p class="project-desc">${item.description}</p>
+            <div class="project-tech-stack">
+              <span class="tech-tag">Econometrics</span>
+              <span class="tech-tag">Policy Research</span>
+              <span class="tech-tag">University of Dhaka</span>
+            </div>
+            <div class="project-card-actions">
+              <a href="${item.link}" target="_blank" rel="noopener" class="btn-card-action btn-accent" title="Read paper on ResearchGate">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                <span>ResearchGate</span>
+              </a>
+              <button onclick="openBibtexModal('${item.id}')" class="btn-card-action" title="View & Copy BibTeX citation">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path><rect x="8" y="2" width="8" height="4" rx="1" ry="1"></rect></svg>
+                <span>BibTeX</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      `);
+    });
   }
 
   // 3. Software Applications

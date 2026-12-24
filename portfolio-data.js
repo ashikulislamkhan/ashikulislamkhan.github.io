@@ -336,27 +336,9 @@ const PORTFOLIO_DATA = {
   ],
 
   // -----------------------------------------------------------------------
-  // 7. CREATIVE & MEDIA WORKS (Branding, Graphic Design & Video Campaigns)
+  // 8. MEDIA WORKS (Video Production & Campaigns)
   // -----------------------------------------------------------------------
   creativeWorks: [
-    {
-      type: "design",
-      title: "1st Political Science Conference organized by PPSRF",
-      category: "Graphics Design and Branding",
-      role: "Lead Graphic Designer",
-      year: "2025",
-      description: "Designed 30+ conference branding and promotional assets alongside 50+ print and digital communication materials, banner graphics, and press collateral.",
-      link: "https://drive.google.com/drive/u/3/folders/1t1Lb46hnu_ZShuSxa8_DAmGXiSoyJPg0"
-    },
-    {
-      type: "design",
-      title: "World Democracy Congress organized by PPSRF",
-      category: "Graphics Design and Branding",
-      role: "Lead Graphic Designer",
-      year: "2025",
-      description: "Directed end-to-end conference visual identity, branding collateral, digital campaign templates, and print-ready production materials.",
-      link: "https://drive.google.com/drive/u/3/folders/1t1Lb46hnu_ZShuSxa8_DAmGXiSoyJPg0"
-    },
     {
       type: "video",
       title: "ECC Freshers’ Breeze 2025 Promo",
