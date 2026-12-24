@@ -2626,17 +2626,18 @@ const PORTFOLIO_DATA = {
   // -----------------------------------------------------------------------
   // 6. BUSINESS & DATA ANALYTICS WORKS (Dashboards, SQL, Python, Case Studies)
   // -----------------------------------------------------------------------
-  // Add entries here anytime in this format:
-  // {
-  //   title: "Project Title",
-  //   category: "Business & Data",
-  //   year: "2026",
-  //   role: "Data Analysis · SQL / Python / Power BI",
-  //   description: "Summary of analytical findings and business impact.",
-  //   stack: ["SQL", "Python", "Power BI", "Excel"],
-  //   link: "https://..."
-  // }
-  businessDataWorks: [],
+  businessDataWorks: [
+    {
+      title: "INFINITE WEAR — Bangladesh fCommerce Business Analytics & Reporting",
+      category: "Business & Data",
+      year: "Dec 2026",
+      role: "MS Excel · Power Query · Pivot Tables · Executive Dashboard",
+      description: "End-to-end MS Excel business analytics workbook analyzing 360 orders (BDT 618,420 net revenue, 51.3% gross margin) across 12 jersey SKUs. Automated Power Query ETL cleaning, VLOOKUP/XLOOKUP cost joins, SUMIF/COUNTIFS risk models, and 3 shared-cache Pivot Tables with interactive slicers—uncovering a 4x Outside-Dhaka and 8x COD return-rate gap.",
+      stack: ["MS Excel", "Power Query", "XLOOKUP / VLOOKUP", "Pivot Tables & Slicers", "fCommerce Analytics"],
+      githubUrl: "https://github.com/ashikulislamkhan/infinite-wear-excel-analytics",
+      liveUrl: "https://ashikulislamkhan.github.io/infinite-wear-excel-analytics/"
+    }
+  ],
 
   // -----------------------------------------------------------------------
   // 7. APPLICATIONS BUILT (Software / Code Projects)
@@ -4442,6 +4443,25 @@ function renderPortfolio(filterKey) {
   if (filterKey === "all" || filterKey === "data") {
     if (businessData.length > 0) {
       businessData.forEach(item => {
+        const repoLink = item.githubUrl || item.link || "";
+        const viewerLink = item.liveUrl || "";
+        const actionsHtml = (repoLink || viewerLink) ? `
+          <div class="project-card-actions">
+            ${repoLink ? `
+              <a href="${repoLink}" target="_blank" rel="noopener" class="btn-card-action btn-accent" title="Inspect GitHub Repository">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                <span>GitHub Repo</span>
+              </a>
+            ` : ""}
+            ${viewerLink ? `
+              <a href="${viewerLink}" target="_blank" rel="noopener" class="btn-card-action" title="Open Interactive Workbook Viewer">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                <span>Live Viewer</span>
+              </a>
+            ` : ""}
+          </div>
+        ` : "";
+
         cardsHtml.push(`
           <article class="project-card">
             <div class="project-card-header">
@@ -4457,14 +4477,7 @@ function renderPortfolio(filterKey) {
                   ${item.stack.map(st => `<span class="tech-tag">${st}</span>`).join("")}
                 </div>
               ` : ""}
-              ${item.link ? `
-                <div class="project-card-actions">
-                  <a href="${item.link}" target="_blank" rel="noopener" class="btn-card-action btn-accent" style="width: 100%;" title="Open ${item.title}">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-                    <span>View Case Study</span>
-                  </a>
-                </div>
-              ` : ""}
+              ${actionsHtml}
             </div>
           </article>
         `);

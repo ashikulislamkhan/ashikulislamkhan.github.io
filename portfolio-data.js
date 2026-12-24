@@ -280,17 +280,18 @@ const PORTFOLIO_DATA = {
   // -----------------------------------------------------------------------
   // 6. BUSINESS & DATA ANALYTICS WORKS (Dashboards, SQL, Python, Case Studies)
   // -----------------------------------------------------------------------
-  // Add entries here anytime in this format:
-  // {
-  //   title: "Project Title",
-  //   category: "Business & Data",
-  //   year: "2026",
-  //   role: "Data Analysis · SQL / Python / Power BI",
-  //   description: "Summary of analytical findings and business impact.",
-  //   stack: ["SQL", "Python", "Power BI", "Excel"],
-  //   link: "https://..."
-  // }
-  businessDataWorks: [],
+  businessDataWorks: [
+    {
+      title: "INFINITE WEAR — Bangladesh fCommerce Business Analytics & Reporting",
+      category: "Business & Data",
+      year: "Dec 2026",
+      role: "MS Excel · Power Query · Pivot Tables · Executive Dashboard",
+      description: "End-to-end MS Excel business analytics workbook analyzing 360 orders (BDT 618,420 net revenue, 51.3% gross margin) across 12 jersey SKUs. Automated Power Query ETL cleaning, VLOOKUP/XLOOKUP cost joins, SUMIF/COUNTIFS risk models, and 3 shared-cache Pivot Tables with interactive slicers—uncovering a 4x Outside-Dhaka and 8x COD return-rate gap.",
+      stack: ["MS Excel", "Power Query", "XLOOKUP / VLOOKUP", "Pivot Tables & Slicers", "fCommerce Analytics"],
+      githubUrl: "https://github.com/ashikulislamkhan/infinite-wear-excel-analytics",
+      liveUrl: "https://ashikulislamkhan.github.io/infinite-wear-excel-analytics/"
+    }
+  ],
 
   // -----------------------------------------------------------------------
   // 7. APPLICATIONS BUILT (Software / Code Projects)
