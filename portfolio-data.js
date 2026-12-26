@@ -44,8 +44,9 @@ const PORTFOLIO_DATA = {
     
     socials: {
       portfolio: "https://ashikulislamkhan.github.io/",
-      linkedin: "https://www.linkedin.com/in/ashikul-islam-khan/",
       github: "https://github.com/ashikulislamkhan",
+      linkedin: "https://www.linkedin.com/in/ashikul-islam-khan/",
+      x: "https://x.com/AshikulIslamK",
       researchgate: "https://www.researchgate.net/profile/Ashikul-Islam-Khan",
       googlescholar: "https://scholar.google.com/citations?hl=en&authuser=3&user=39HR9nwAAAAJ",
       orcid: "https://orcid.org/0009-0001-2470-6484",
