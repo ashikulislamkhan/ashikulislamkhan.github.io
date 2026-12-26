@@ -288,8 +288,8 @@ const PORTFOLIO_DATA = {
       role: "MS Excel · Power Query · Pivot Tables · Executive Dashboard",
       description: "End-to-end MS Excel business analytics workbook analyzing 360 orders (BDT 618,420 net revenue, 51.3% gross margin) across 12 jersey SKUs. Automated Power Query ETL cleaning, VLOOKUP/XLOOKUP cost joins, SUMIF/COUNTIFS risk models, and 3 shared-cache Pivot Tables with interactive slicers—uncovering a 4x Outside-Dhaka and 8x COD return-rate gap.",
       stack: ["MS Excel", "Power Query", "XLOOKUP / VLOOKUP", "Pivot Tables & Slicers", "fCommerce Analytics"],
-      githubUrl: "https://github.com/ashikulislamkhan/infinite-wear-excel-analytics",
-      liveUrl: "https://ashikulislamkhan.github.io/infinite-wear-excel-analytics/"
+      projectUrl: "https://ashikulislamkhan.github.io/infinite-wear-excel-analytics/",
+      githubUrl: "https://github.com/ashikulislamkhan/infinite-wear-excel-analytics"
     }
   ],
 
